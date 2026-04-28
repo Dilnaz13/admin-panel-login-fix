@@ -7,7 +7,7 @@ import {
 } from '@/types';
 import { authStorage } from './auth';
 
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://lakes-backend.onrender.com';
+const API_URL = process.env.NEXT_PUBLIC_API_URL || 'https://lakes-backend-5z6q.onrender.com/';
 
 type RequestOptions = RequestInit & {
   token?: string;
@@ -243,7 +243,7 @@ export const api = {
     },
   ): Promise<WaterBody> => {
     return request<WaterBody>(`/water-bodies/${id}`, {
-      method: 'PUT',
+      method: 'PATCH',
       body: JSON.stringify(body),
     });
   },

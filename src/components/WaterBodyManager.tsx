@@ -146,6 +146,7 @@ export function WaterBodyManager() {
 
   return (
     <div className="stack">
+
       {/* FORM */}
       <div className="card stack">
         <h3>{editingId ? 'Edit water body' : 'Create water body'}</h3>
@@ -157,6 +158,66 @@ export function WaterBodyManager() {
           <input placeholder="Latitude" value={form.latitude} onChange={(e) => setForm({ ...form, latitude: e.target.value })} />
           <input placeholder="Longitude" value={form.longitude} onChange={(e) => setForm({ ...form, longitude: e.target.value })} />
           <input placeholder="Cadastral" value={form.cadastralNumber} onChange={(e) => setForm({ ...form, cadastralNumber: e.target.value })} />
+        </div>
+
+        {/* 💥 PASSPORT BLOCK */}
+        <h4 style={{ marginTop: 20 }}>Passport</h4>
+
+        <div className="form-grid">
+          <input
+            placeholder="Area"
+            value={form.passport.area}
+            onChange={(e) =>
+              setForm({
+                ...form,
+                passport: { ...form.passport, area: e.target.value },
+              })
+            }
+          />
+
+          <input
+            placeholder="Max depth"
+            value={form.passport.maxDepth}
+            onChange={(e) =>
+              setForm({
+                ...form,
+                passport: { ...form.passport, maxDepth: e.target.value },
+              })
+            }
+          />
+
+          <input
+            placeholder="Avg depth"
+            value={form.passport.avgDepth}
+            onChange={(e) =>
+              setForm({
+                ...form,
+                passport: { ...form.passport, avgDepth: e.target.value },
+              })
+            }
+          />
+
+          <input
+            placeholder="Fishery type"
+            value={form.passport.fisheryType}
+            onChange={(e) =>
+              setForm({
+                ...form,
+                passport: { ...form.passport, fisheryType: e.target.value },
+              })
+            }
+          />
+
+          <input
+            placeholder="Ichthyofauna"
+            value={form.passport.ichthyofauna}
+            onChange={(e) =>
+              setForm({
+                ...form,
+                passport: { ...form.passport, ichthyofauna: e.target.value },
+              })
+            }
+          />
         </div>
 
         <button className="btn" onClick={submit}>

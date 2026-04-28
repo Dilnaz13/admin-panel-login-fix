@@ -11,6 +11,8 @@ import { PageHeader } from '@/components/PageHeader';
 import { KpiCard } from '@/components/KpiCard';
 import { UserManager } from '@/components/UserManager';
 
+import { LayoutDashboard } from "lucide-react";
+
 type User = {
   id: string;
   login: string;
@@ -69,6 +71,8 @@ export default function DashboardPage() {
         <PageHeader
           title="Dashboard"
           description="Обзор пользователей и основных сущностей системы lakes-backend"
+          icon={<LayoutDashboard />}
+
         />
 
         {error && (
